@@ -547,6 +547,54 @@ test('Bearer token', async ({ request }) => {
 
 
 
+//Git commands for every new project
+
+Open your project folder
+
+Step 1: Open your project folder
+cd C:\PlaywrightTypeScript\NewPlaywrightProject
+
+Step 2: Initialize Git
+git init
+
+Step 3: Add project files
+git add .
+
+Step 4: Commit your files
+git commit -m "Initial commit"
+
+Step 5: Create main branch
+git branch -M main
+
+
+Step 6:  
+Go to GitHub New Repository.
+- Repository name: NewPlaywrightProject
+- Select Public or Private.
+- Don't initialize with README if your local project already contains files.
+- Click Create Repository.
+
+Step 7: Connect local project to GitHub
+Copy the repository URL and execute:
+git remote add origin https://github.com/murahariashok/NewPlaywrightProject.git
+
+Purpose: Connects your local repository to the GitHub repository.
+
+Step 8: Push your project
+git push -u origin main
+Purpose: Uploads your local commits to GitHub and sets upstream tracking.
+
+
+
+git init 
+git add . 
+git commit -m "Initial commit"
+git branch -M main
+PlaywrightProject  : Create GitHub repository
+git remote add origin https://github.com/murahariashok/PlaywrightProject.git
+git push -u origin main
+
+
 
 
 
